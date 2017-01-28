@@ -24,7 +24,7 @@ native Photoshop CC panels. It is comprised of 5 components:
 1. **Context Header** - Thumbnail and fields for the current context
 2. **Favorites Shelf** - Designed to show the most commonly used apps for the current context
 3. **Command List** - All non-favorited commands for the current context
-4. **Panel Flyout Menu** - Additional context related commands and debugging tools
+4. **Context Menu** - Additional context related commands and debugging tools
 5. **Logging Console** - A console overlay that displays logging output for debugging
 
 These components are outlined in the following sections:
@@ -91,13 +91,13 @@ The command list buttons behave in a manner similar to those in the favorites
 shelf. The only real difference is that they display as a list with the full
 name to the right of their icon.
 
-## Panel Flyout Menu
+## Context Menu
 
 Any commands registered as context menu commands will show in the Shotgun
-extension panel's flyout menu.
+extension panel's context menu.
 
 <center>
-![Flyout Menu](images/extension_flyout.png)
+![Context Menu](images/extension_context_menu.png)
 </center>
 
 Like the other command areas, these commands will change along with the context.
