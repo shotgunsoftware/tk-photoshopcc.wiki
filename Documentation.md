@@ -1,7 +1,7 @@
 The Shotgun engine for Photoshop CC provides a platform for integrating Shotgun
 into your Photoshop CC workflow. It consists of a standard Shotgun Pipeline
-Toolkit engine and an Adobe CC extension built upon Adobe's Common Extension
-Platform.
+Toolkit engine and an Adobe CC extension built upon Adobe's [Common
+Extensibility Platform](http://www.adobe.com/devnet/creativesuite/articles/adobe-cep-apis.html) (CEP).
 
 Once enabled, a **Shotgun** panel becomes available in Photoshop CC which
 displays information about the current Shotgun context as well as the commands
