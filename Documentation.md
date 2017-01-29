@@ -45,7 +45,7 @@ file or create a new once. Once the context is determined by the engine, the
 header will update to display the context's thumbnail field detail. The field
 information is controlled by a hook. For information on how to customize the
 field display, see the [Installation & Configuration > Context Fields Display
-Hook](#Context_Fields_Display_hook) section below.
+Hook](#context-fields-display-hook) section below.
 
 It should also be noted that since Photoshop CC is a multiple document interface,
 the context, and therefore the Shotgun extension, will update as you change the
@@ -71,7 +71,7 @@ Clicking one of the buttons will trigger the callback for the registered command
 to execute.
 
 For details on how to specify command favorites, see the [Installation &
-Configuration > Shelf Favorites](#Shelf Favorites) section below.
+Configuration > Shelf Favorites](#shelf-favorites) section below.
 
 ## Command List
 
@@ -164,7 +164,7 @@ determined and the commands are displayed.
 
 ## Configuring Favorites
 
-The [Favorites Shelf](#Favorites_shelf) can be configured to display any of the
+The [Favorites Shelf](#favorites-shelf) can be configured to display any of the
 registered commands for your installed apps. To do this, simply add the
 `shelf_favorites` setting to the `tk-photoshopcc` section of your environment
 configuration. Here's an example:
@@ -188,7 +188,7 @@ dialogs. These 4 commands will now show in the favorites shelf.
 ## Context Fields Display Hook
 
 The engine comes with a hook to control the fields displayed in the [Context
-Header](#Context_Header) section of the panel. There are two methods in the
+Header](#context-header) section of the panel. There are two methods in the
 hook that can be overriden to customize what is displayed.
 
 The first method is the `get_entity_fields()` method. This method accepts an
