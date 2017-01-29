@@ -159,18 +159,54 @@ in the Photoshop CC layout without having to be enabled on subsequent launches.
 Once enabled, and on future launches, the extension panel will display a loading
 screen while the Shotgun integration is bootstrapping.
 
-<center>
-![Loading screen](images/loading_screen.png)
-</center>
-
 This screen typically displays for a few seconds before the current context is
 determined and the commands are displayed.
 
-## Shelf Favorites
+## Configuring Favorites
+
+The [Favorites Shelf](#Favorites_shelf) can be configured to display any of the
+registered commands for your installed apps. To do this, simply add the
+`shelf_favorites` setting to the `tk-photoshopcc` section of your environment
+configuration. Here's an example:
+
+```yaml
+shelf_favorites:
+    - {app_instance: tk-multi-workfiles2, name: File Save...}
+    - {app_instance: tk-multi-workfiles2, name: File Open...}
+    - {app_instance: tk-multi-publish, name: Publish...}
+    - {app_instance: tk-multi-snapshot, name: Snapshot...}
+```
+
+The value of the setting is a list of dictionaries identifying a registered
+command in provided by one of the installed apps in the configuration. The
+`app_instance` key identifies a particular installed app and the `name` key
+matches the display name registered by that app. In the example above, you can
+see 4 favorited commands; the file open and save dialogs from the
+`tk-multi-workfiles2` app as well as the standard Toolkit publish and snapshot
+dialogs. These 4 commands will now show in the favorites shelf.
 
 ## Context Fields Display Hook
 
-## Unknown Shotgun Context
+The engine comes with a hook to control the fields displayed in the [Context
+Header](#Context_Header) section of the panel. There are two methods in the
+hook that can be overriden to customize what is displayed.
+
+The first method is the `get_entity_fields()` method. This method accepts an
+entity type representing the current Shotgun context. The expected return value
+is a list of fields for that entity that should be queried for display. The
+engine itself handles querying the data asynchronously.
+
+Once the data has been queried from Shotgun, the second method in the hook is
+called. This method, `get_context_html()`, receives the context entity
+dictionary populated with the queried fields specified by the
+`get_entity_fields()` method. The expected return value is a string containing
+formatted html to display the queried entity fields.
+
+The [default hook implementation](https://github.com/shotgunsoftware/tk-photoshopcc/blob/master/hooks/context_fields_display.py)
+is a good reference as to what is required by these methods.
+
+It should be noted that the engine will always display the entity thumbnail (if
+available).
 
 # Technical Details
 
