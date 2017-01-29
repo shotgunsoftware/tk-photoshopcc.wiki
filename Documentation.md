@@ -222,8 +222,8 @@ The engine exposes the Javascript API for Photoshop CC to Python. The full docs
 for this API can be found
 [here](http://wwwimages.adobe.com/content/dam/Adobe/en/devnet/photoshop/pdfs/photoshop-cc-javascript-ref-2015.pdf).
 
-The Photoshop API object is exposed as `engine.adobe.app`. See the examples
-below to see how it is possible to directly manipulate the Photoshop DOM from
+The Photoshop API object is exposed as `engine.adobe.app`. The examples
+below show how it is possible to directly manipulate the Photoshop DOM from
 within toolkit apps and hooks. The standard Toolkit apps also contain working
 examples of how to interact with Photoshop documents.
 
