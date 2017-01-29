@@ -71,7 +71,7 @@ Clicking one of the buttons will trigger the callback for the registered command
 to execute.
 
 For details on how to specify command favorites, see the [Installation &
-Configuration > Shelf Favorites](#shelf-favorites) section below.
+Configuration > Shelf Favorites](#configuring-favorites) section below.
 
 ## Command List
 
@@ -210,12 +210,7 @@ available).
 
 # Technical Details
 
-## Requirements
-
-### Python
-### PySide
-
-## Logging
+## PySide
 
 ## Developer notes
 
@@ -223,8 +218,38 @@ available).
 
 #### Examples
 
-### Debugging
-
 ## Environment Variables
 
+To aid in debugging, there are a set of environment variables that change some
+of the engine's default values:
+
+`SHOTGUN_ADOBE_DISABLE_AUTO_INSTALL` - Prevents the startup process from
+attempting to auto-install or auto-update the extension bundled with the engine.
+
+`SHOTGUN_ADOBE_HEARTBEAT_INTERVAL` - How long in seconds python between
+heartbeats (default is 1.0 seconds). The legacy environment variable
+`SGTK_PHOTOSHOP_HEARTBEAT_INTERVAL` is also respected if set.
+
+`SHOTGUN_ADOBE_HEARTBEAT_TIMEOUT` - How long in seconds python waits for
+photoshop to answer its heartbeat (default is 0.5 seconds). The legacy
+environment variable `SGTK_PHOTOSHOP_HEARTBEAT_TIMEOUT` is also respected if
+set.
+
+`SHOTGUN_ADOBE_HEARTBEAT_TOLERANCE` - The number of heartbeat errors before
+quitting (default is 2). The legacy environment variable
+`SGTK_PHOTOSHOP_HEARTBEAT_TOLERANCE` is also respected if set.
+
+`SHOTGUN_ADOBE_NETWORK_DEBUG` - include additional networking debug messages
+when logging output. The legacy environment variable
+`SGTK_PHOTOSHOP_NETWORK_DEBUG` is also respected if set.
+
+`SHOTGUN_ADOBE_PYTHON` - the path to the python to use when launching the
+engine. If not set, the system python is used.
+
+`SHOTGUN_ADOBE_RESPONSE_TIMEOUT` - How long in seconds python waits for a
+response from photoshop (default is 300 seconds). The legacy environment
+variable `SGTK_PHOTOSHOP_TIMEOUT` is also respected if set.
+
 ## Transitioning from the previous integration (`tk-photoshop`)
+
+**LINK TO TRANSITION DOC HERE**
