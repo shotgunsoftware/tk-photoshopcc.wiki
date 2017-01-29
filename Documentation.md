@@ -125,6 +125,14 @@ apps, see the [Administering Toolkit](https://support.shotgunsoftware.com/hc/en-
 article. In addition, you can reference the [default toolkit config](https://github.com/shotgunsoftware/tk-config-default)
 as an example of how to configure the integration.
 
+## PySide
+
+The Shotgun engine for Photoshop CC relies on PySide. Please see the official
+instructions for [Installing
+Pyside](http://pyside.readthedocs.io/en/latest/installing/index.html).
+
+## CEP Extension
+
 The extension itself is bundled with the engine and the engine handles
 installation automatically on the first launch of Photoshop CC after
 configuration. The extension is installed on the artist's local machine in the
@@ -208,15 +216,20 @@ is a good reference as to what is required by these methods.
 It should be noted that the engine will always display the entity thumbnail (if
 available).
 
-# Technical Details
+## Photoshop API
 
-## PySide
+The engine exposes the Javascript API for Photoshop CC to Python. The full docs
+for this API can be found
+[here](http://wwwimages.adobe.com/content/dam/Adobe/en/devnet/photoshop/pdfs/photoshop-cc-javascript-ref-2015.pdf).
 
-## Developer notes
+The Photoshop API object is exposed as `engine.adobe.app`. See the examples
+below to see how it is possible to directly manipulate the Photoshop DOM from
+within toolkit apps and hooks. The standard Toolkit apps also contain working
+examples of how to interact with Photoshop documents.
 
-### Photoshop API
+### Examples
 
-#### Examples
+** TODO: add updated examples here **
 
 ## Environment Variables
 
