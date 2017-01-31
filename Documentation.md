@@ -306,6 +306,11 @@ engine. If not set, the system python is used.
 response from photoshop (default is 300 seconds). The legacy environment
 variable `SGTK_PHOTOSHOP_TIMEOUT` is also respected if set.
 
-## Transitioning from the previous integration (`tk-photoshop`)
+## Transitioning from the previous integration
 
-**LINK TO TRANSITION DOC HERE**
+For instructions on how to transition from the legacy Photoshop integration,
+please see [this document](https://shotgunsoftware.zendesk.com/knowledge/articles/115000027894).
+If you run into any trouble or have any further questions about this transition,
+please contact [support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
+
+
