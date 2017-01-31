@@ -280,14 +280,13 @@ To aid in debugging, there are a set of environment variables that change some
 of the engine's default values:
 
 `SHOTGUN_ADOBE_DISABLE_AUTO_INSTALL` - Prevents the startup process from
-attempting to auto-install or auto-update the extension bundled with the engine.
+attempting to automatically install or update the extension bundled with the engine.
 
-`SHOTGUN_ADOBE_HEARTBEAT_INTERVAL` - How long in seconds python between
-heartbeats (default is 1.0 seconds). The legacy environment variable
+`SHOTGUN_ADOBE_HEARTBEAT_INTERVAL` - The Python heartbeat interval in seconds (default is 1 second). The legacy environment variable
 `SGTK_PHOTOSHOP_HEARTBEAT_INTERVAL` is also respected if set.
 
-`SHOTGUN_ADOBE_HEARTBEAT_TIMEOUT` - How long in seconds python waits for
-photoshop to answer its heartbeat (default is 0.5 seconds). The legacy
+`SHOTGUN_ADOBE_HEARTBEAT_TIMEOUT` - How long, in seconds, Python waits for
+Photoshop to answer its heartbeat (default is 0.5 seconds). The legacy
 environment variable `SGTK_PHOTOSHOP_HEARTBEAT_TIMEOUT` is also respected if
 set.
 
@@ -295,15 +294,15 @@ set.
 quitting (default is 2). The legacy environment variable
 `SGTK_PHOTOSHOP_HEARTBEAT_TOLERANCE` is also respected if set.
 
-`SHOTGUN_ADOBE_NETWORK_DEBUG` - include additional networking debug messages
+`SHOTGUN_ADOBE_NETWORK_DEBUG` - Include additional networking debug messages
 when logging output. The legacy environment variable
 `SGTK_PHOTOSHOP_NETWORK_DEBUG` is also respected if set.
 
-`SHOTGUN_ADOBE_PYTHON` - the path to the python to use when launching the
-engine. If not set, the system python is used.
+`SHOTGUN_ADOBE_PYTHON` - The path to the Python executable to use when launching the
+engine. If not set, the system Python is used. If Photoshop is launched from a Python process, like Shotgun Desktop or via the tk-shell engine, the Python used by that process will be used by the Photoshop integration.
 
-`SHOTGUN_ADOBE_RESPONSE_TIMEOUT` - How long in seconds python waits for a
-response from photoshop (default is 300 seconds). The legacy environment
+`SHOTGUN_ADOBE_RESPONSE_TIMEOUT` - How long, in seconds, Python waits for a
+response from Photoshop (default is 300 seconds). The legacy environment
 variable `SGTK_PHOTOSHOP_TIMEOUT` is also respected if set.
 
 ## Transitioning from the previous integration
