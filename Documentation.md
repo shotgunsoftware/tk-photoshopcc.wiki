@@ -3,8 +3,7 @@ into your Photoshop CC workflow. It consists of a standard Shotgun Pipeline
 Toolkit engine and an Adobe CC extension built upon Adobe's [Common
 Extensibility Platform](http://www.adobe.com/devnet/creativesuite/articles/adobe-cep-apis.html) (CEP).
 
-Once enabled, a **Shotgun** panel becomes available in Photoshop CC which
-displays information about the current Shotgun context as well as the commands
+Once enabled, a **Shotgun** panel becomes available in Photoshop CC. It displays information about the current Shotgun context as well as the commands
 that are registered for the apps installed in that context.
 
 <center>
