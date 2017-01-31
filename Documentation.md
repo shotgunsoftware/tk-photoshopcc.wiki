@@ -3,8 +3,7 @@ into your Photoshop CC workflow. It consists of a standard Shotgun Pipeline
 Toolkit engine and an Adobe CC extension built upon Adobe's [Common
 Extensibility Platform](http://www.adobe.com/devnet/creativesuite/articles/adobe-cep-apis.html) (CEP).
 
-Once enabled, a **Shotgun** panel becomes available in Photoshop CC which
-displays information about the current Shotgun context as well as the commands
+Once enabled, a **Shotgun** panel becomes available in Photoshop CC. It displays information about the current Shotgun context as well as the commands
 that are registered for the apps installed in that context.
 
 <center>
@@ -21,13 +20,11 @@ native Photoshop CC panels. It is comprised of 5 components:
 </center>
 
 
-1. **Context Header** - Thumbnail and fields for the current context
-2. **Favorites Shelf** - Designed to show the most commonly used apps for the current context
-3. **Command List** - All non-favorited commands for the current context
-4. **Context Menu** - Additional context related commands and debugging tools
-5. **Logging Console** - A console overlay that displays logging output for debugging
-
-These components are outlined in the following sections:
+1. **Context Header** - Thumbnail and fields for the current context.
+2. **Favorites Shelf** - Designed to show the most commonly-used apps for the current context.
+3. **Command List** - All non-favorited commands for the current context.
+4. **Context Menu** - Additional context-related commands and debugging tools.
+5. **Logging Console** - A console overlay that displays logging output for debugging.
 
 ## Context Header
 
@@ -38,16 +35,16 @@ the current Shotgun context.
 ![Context Header](images/extension_header.png)
 </center>
 
-The context is determined by the currently open
+The context is determined by the currently-active
 document. The [Shotgun Workfiles](https://support.shotgunsoftware.com/hc/en-us/articles/219033088-Your-Work-Files)
 app is typically used to browse to a Shotgun context and either open an existing
-file or create a new once. Once the context is determined by the engine, the
+file or create a new one. Once the context is determined by the engine, the
 header will update to display the context's thumbnail field detail. The field
 information is controlled by a hook. For information on how to customize the
 field display, see the [Installation & Configuration > Context Fields Display
 Hook](#context-fields-display-hook) section below.
 
-It should also be noted that since Photoshop CC is a multiple document interface,
+It should also be noted that since Photoshop CC is a multi-document interface,
 the context, and therefore the Shotgun extension, will update as you change the
 active document. It is important that artists understand this behavior,
 especially when working in multiple Shotgun contexts simultaneously.
@@ -84,7 +81,7 @@ current context.
 
 Typically, apps installed within a pipeline configuration will register one or
 more commands that are displayed here. If the commands are not identified as
-favorites, and are not identified as context menu commands, they will display
+favorites, and are not identified as context-menu commands, they will display
 here.
 
 The command list buttons behave in a manner similar to those in the favorites
@@ -106,21 +103,21 @@ available here.
 
 ## Logging Console
 
-The logging console shows all the logging output from both the CEP javascript
-interpreter and Toolkit's python process.
+The logging console shows all of the logging output from both the CEP Javascript
+interpreter and Toolkit's Python process.
 
 <center>
 ![Console](images/extension_console.png)
 </center>
 
 If there are any issues with the extension that require support, the logging
-console output is extremely useful for helping the Shotgun Support team debug
+console output is extremely useful for helping the Shotgun support team debug
 the problem.
 
 # Installation & Configuration
 
 Installation of the Shotgun Engine for Photoshop CC follows the same protocol
-as the other Shotugn integrations. For information on installing engines and
+as the other Shotgun integrations. For information on installing engines and
 apps, see the [Administering Toolkit](https://support.shotgunsoftware.com/hc/en-us/articles/219033178-Administering-Toolkit)
 article. In addition, you can reference the [default toolkit config](https://github.com/shotgunsoftware/tk-config-default)
 as an example of how to configure the integration.
@@ -134,8 +131,7 @@ Pyside](http://pyside.readthedocs.io/en/latest/installing/index.html).
 ## CEP Extension
 
 The extension itself is bundled with the engine and the engine handles
-installation automatically on the first launch of Photoshop CC after
-configuration. The extension is installed on the artist's local machine in the
+installation automatically on the first launch of Photoshop CC. The extension is installed on the artist's local machine in the
 standard, OS-specific CEP extension directories:
 
 ```shell
@@ -149,8 +145,8 @@ standard, OS-specific CEP extension directories:
 Each time Photoshop CC is launched, the engine bootstrap code will check the
 version of the extension that is bundled with the engine against the version
 that is installed on the machine. This means that after an engine update,
-assuming a new version of the extension came with it, the installed extesion
-will be automatically updated to the newly bundled version.
+assuming a new version of the extension came with it, the installed extension
+will be automatically updated to the newly-bundled version.
 
 ## Enabling the Extension
 
@@ -186,10 +182,10 @@ shelf_favorites:
 ```
 
 The value of the setting is a list of dictionaries identifying a registered
-command in provided by one of the installed apps in the configuration. The
+command provided by one of the installed apps in the configuration. The
 `app_instance` key identifies a particular installed app and the `name` key
-matches the display name registered by that app. In the example above, you can
-see 4 favorited commands; the file open and save dialogs from the
+matches the command's display name registered by that app. In the example above, you can
+see four favorited commands: the file open and save dialogs from the
 `tk-multi-workfiles2` app as well as the standard Toolkit publish and snapshot
 dialogs. These 4 commands will now show in the favorites shelf.
 
@@ -197,7 +193,7 @@ dialogs. These 4 commands will now show in the favorites shelf.
 
 The engine comes with a hook to control the fields displayed in the [Context
 Header](#context-header) section of the panel. There are two methods in the
-hook that can be overriden to customize what is displayed.
+hook that can be overridden to customize what is displayed.
 
 The first method is the `get_entity_fields()` method. This method accepts an
 entity type representing the current Shotgun context. The expected return value
@@ -213,8 +209,7 @@ formatted html to display the queried entity fields.
 The [default hook implementation](https://github.com/shotgunsoftware/tk-photoshopcc/blob/master/hooks/context_fields_display.py)
 is a good reference as to what is required by these methods.
 
-It should be noted that the engine will always display the entity thumbnail (if
-available).
+It should be noted that the engine will always display the entity thumbnail if one is available.
 
 ## Photoshop API
 
@@ -222,14 +217,62 @@ The engine exposes the Javascript API for Photoshop CC to Python. The full docs
 for this API can be found
 [here](http://wwwimages.adobe.com/content/dam/Adobe/en/devnet/photoshop/pdfs/photoshop-cc-javascript-ref-2015.pdf).
 
-The Photoshop API object is exposed as `engine.adobe.app`. The examples
+The Photoshop API object is exposed as `engine.adobe`. The examples
 below show how it is possible to directly manipulate the Photoshop DOM from
-within toolkit apps and hooks. The standard Toolkit apps also contain working
+within Toolkit apps and hooks. The standard Toolkit apps also contain working
 examples of how to interact with Photoshop documents.
 
 ### Examples
+Load a file:
 
-** TODO: add updated examples here **
+```python
+f = adobe.File('/Path/To/File.jpeg')
+adobe.app.load(f)
+```
+
+Set the ruler units to PIXELS:
+
+```python
+pixels = adobe.Units.PIXELS
+adobe.app.preferences.rulerUnits = pixels
+```
+
+Export the current doc for the web with default options:
+
+```python
+temp_thumb_file = adobe.File(out_path)
+save_for_web = adobe.ExportType.SAVEFORWEB
+export_options = adobe.ExportOptionsSaveForWeb()
+adobe.app.activeDocument.exportDocument(temp_thumb_file, save_for_web, export_options)
+```
+
+Export each layer as a separate file:
+
+```python
+doc = adobe.app.activeDocument
+layers = doc.artLayers
+layers = [layers[i] for i in xrange(layers.length)]
+original_visibility = [layer.visible for layer in layers]
+
+save_for_web = adobe.ExportType.SAVEFORWEB
+export_options = adobe.ExportOptionsSaveForWeb()
+
+for layer in layers:
+    layer.visible = False
+
+for layer in layers:
+    layer.visible = True
+    out_file = adobe.File("c:/layer.%s.jpg" % str(layer.name))
+    doc.exportDocument(
+        out_file,
+        save_for_web,
+        export_options,
+    )
+    layer.visible = False
+
+for (i, layer) in enumerate(layers):
+    layer.visible = original_visibility[i]
+```
 
 ## Environment Variables
 
