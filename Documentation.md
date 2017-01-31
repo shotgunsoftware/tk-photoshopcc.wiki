@@ -262,7 +262,7 @@ for layer in layers:
 
 for layer in layers:
     layer.visible = True
-    out_file = adobe.File("c:/YES.%s.jpg" % str(layer.name))
+    out_file = adobe.File("c:/layer.%s.jpg" % str(layer.name))
     doc.exportDocument(
         out_file,
         save_for_web,
