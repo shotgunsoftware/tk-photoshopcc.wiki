@@ -20,11 +20,11 @@ native Photoshop CC panels. It is comprised of 5 components:
 </center>
 
 
-1. **Context Header** - Thumbnail and fields for the current context
-2. **Favorites Shelf** - Designed to show the most commonly used apps for the current context
-3. **Command List** - All non-favorited commands for the current context
-4. **Context Menu** - Additional context related commands and debugging tools
-5. **Logging Console** - A console overlay that displays logging output for debugging
+1. **Context Header** - Thumbnail and fields for the current context.
+2. **Favorites Shelf** - Designed to show the most commonly-used apps for the current context.
+3. **Command List** - All non-favorited commands for the current context.
+4. **Context Menu** - Additional context-related commands and debugging tools.
+5. **Logging Console** - A console overlay that displays logging output for debugging.
 
 These components are outlined in the following sections:
 
