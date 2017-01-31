@@ -223,8 +223,56 @@ within Toolkit apps and hooks. The standard Toolkit apps also contain working
 examples of how to interact with Photoshop documents.
 
 ### Examples
+Load a file:
 
-** TODO: add updated examples here **
+```python
+f = adobe.File('/Path/To/File.jpeg')
+adobe.app.load(f)
+```
+
+Set the ruler units to PIXELS:
+
+```python
+pixels = adobe.Units.PIXELS
+adobe.app.preferences.rulerUnits = pixels
+```
+
+Export the current doc for the web with default options:
+
+```python
+temp_thumb_file = adobe.File(out_path)
+save_for_web = adobe.ExportType.SAVEFORWEB
+export_options = adobe.ExportOptionsSaveForWeb()
+adobe.app.activeDocument.exportDocument(temp_thumb_file, save_for_web, export_options)
+```
+
+Export each layer as a separate file:
+
+```python
+doc = adobe.app.activeDocument
+layers = doc.artLayers
+layers = [layers[i] for i in xrange(layers.length)]
+original_visibility = [layer.visible for layer in layers]
+
+save_for_web = adobe.ExportType.SAVEFORWEB
+export_options = adobe.ExportOptionsSaveForWeb()
+
+for layer in layers:
+    layer.visible = False
+
+for layer in layers:
+    layer.visible = True
+    out_file = adobe.File("c:/YES.%s.jpg" % str(layer.name))
+    doc.exportDocument(
+        out_file,
+        save_for_web,
+        export_options,
+    )
+    layer.visible = False
+
+for (i, layer) in enumerate(layers):
+    layer.visible = original_visibility[i]
+```
 
 ## Environment Variables
 
