@@ -1,10 +1,12 @@
 The Shotgun engine for Photoshop CC provides a platform for integrating Shotgun
 into your Photoshop CC workflow. It consists of a standard Shotgun Pipeline
-Toolkit engine and an Adobe CC extension built upon Adobe's [Common
-Extensibility Platform](http://www.adobe.com/devnet/creativesuite/articles/adobe-cep-apis.html) (CEP).
+Toolkit engine and an Adobe CC extension built upon Adobe's
+[Common Extensibility Platform](https://github.com/Adobe-CEP/CEP-Resources#getting-started-with-the-creative-cloud-extension-sdk)
+(CEP).
 
-Once enabled, a **Shotgun** panel becomes available in Photoshop CC. It displays information about the current Shotgun context as well as the commands
-that are registered for the apps installed in that context.
+Once enabled, a **Shotgun** panel becomes available in Photoshop CC. It displays
+information about the current Shotgun context as well as the commands that are
+registered for the apps installed in that context.
 
 <center>
 ![Shotgun engine for Photoshop CC](images/photoshopcc_extension.png)
@@ -72,7 +74,7 @@ The context is determined by the currently-active document. Once the context is
 determined by the engine, the header will update to display the context's
 thumbnail field detail. The field information is controlled by a hook. For
 information on how to customize the field display, see the
-[Configuration > Context Fields Display Hook](#context-fields-display-hook)
+[Context Fields Display Hook](#context-fields-display-hook)
 section below.
 
 It should also be noted that since Photoshop CC is a multi-document interface,
@@ -98,8 +100,8 @@ top. Tooltips for the buttons will show by hovering the mouse above them.
 Clicking one of the buttons will trigger the callback for the registered command
 to execute.
 
-For details on how to specify command favorites, see the [Configuration > Shelf Favorites](#configuring-favorites)
-section below.
+For details on how to specify command favorites, see the
+[Shelf Favorites](#configuring-favorites) section below.
 
 ## Command list
 
@@ -203,9 +205,9 @@ dialogs. These four commands will now show in the favorites shelf.
 
 ## Context fields display hook
 
-The engine comes with a hook to control the fields displayed in the [Context
-Header](#context-header) section of the panel. There are two methods in the
-hook that can be overridden to customize what is displayed.
+The engine comes with a hook to control the fields displayed in the
+[Context Header](#context-header) section of the panel. There are two methods in
+the hook that can be overridden to customize what is displayed.
 
 The first method is the `get_entity_fields()` method. This method accepts an
 entity type representing the current Shotgun context. The expected return value
@@ -320,8 +322,10 @@ variable `SGTK_PHOTOSHOP_TIMEOUT` is also respected if set.
 ## Transitioning from the previous integration
 
 For instructions on how to transition from the legacy Photoshop integration,
-please see [this document](https://shotgunsoftware.zendesk.com/knowledge/articles/115000027894).
+please see
+[this document](https://shotgunsoftware.zendesk.com/knowledge/articles/115000027894).
 If you run into any trouble or have any further questions about this transition,
-please contact [support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
+please contact
+[support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
 
 
