@@ -12,7 +12,7 @@ registered for the apps installed in that context.
 ![Shotgun engine for Photoshop CC](images/photoshopcc_extension.png)
 </center>
 
-# Overview
+# Interface Overview
 
 The Shotgun extension panel uses the same color palette and basic layout as
 native Photoshop CC panels. It is comprised of five components:
@@ -22,11 +22,11 @@ native Photoshop CC panels. It is comprised of five components:
 </center>
 <br><br>
 
-1. **[Context Header](#context-header)** - Thumbnail and fields for the current context.
-2. **[Favorites Shelf](#favorites-shelf)** - Designed to show the most commonly-used apps for the current context.
-3. **[Command List](#command-list)** - All non-favorited commands for the current context.
-4. **[Context Menu](#context-menu)** - Additional context-related commands and debugging tools.
-5. **[Logging Console](#logging-console)** - A console overlay that displays logging output for debugging.
+1. **[Context Header](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Context%20header)** - Thumbnail and fields for the current context.
+2. **[Favorites Shelf](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Favorites%20shelf)** - Designed to show the most commonly-used apps for the current context.
+3. **[Command List](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Command%20list)** - All non-favorited commands for the current context.
+4. **[Context Menu](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Context%20menu)** - Additional context-related commands and debugging tools.
+5. **[Logging Console](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Logging%20console)** - A console overlay that displays logging output for debugging.
 
 # Installation
 
@@ -74,7 +74,7 @@ The context is determined by the currently-active document. Once the context is
 determined by the engine, the header will update to display the context's
 thumbnail field detail. The field information is controlled by a hook. For
 information on how to customize the field display, see the
-[Context Fields Display Hook](#context-fields-display-hook)
+[Context Fields Display Hook](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Context%20fields%20display%20hook)
 section below.
 
 It should also be noted that since Photoshop CC is a multi-document interface,
@@ -101,7 +101,7 @@ Clicking one of the buttons will trigger the callback for the registered command
 to execute.
 
 For details on how to specify command favorites, see the
-[Shelf Favorites](#configuring-favorites) section below.
+[Shelf Favorites](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Configuring%20favorites) section below.
 
 ## Command list
 
@@ -182,7 +182,7 @@ will be automatically updated to the newly-bundled version.
 
 ## Configuring favorites
 
-The [Favorites Shelf](#favorites-shelf) can be configured to display any of the
+The [Favorites Shelf](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Favorites%20shelf) can be configured to display any of the
 registered commands for your installed apps. To do this, simply add the
 `shelf_favorites` setting to the `tk-photoshopcc` section of your environment
 configuration. Here's an example:
@@ -206,7 +206,7 @@ dialogs. These four commands will now show in the favorites shelf.
 ## Context fields display hook
 
 The engine comes with a hook to control the fields displayed in the
-[Context Header](#context-header) section of the panel. There are two methods in
+[Context Header](https://support.shotgunsoftware.com/hc/en-us/articles/115000026653#Context%20header) section of the panel. There are two methods in
 the hook that can be overridden to customize what is displayed.
 
 The first method is the `get_entity_fields()` method. This method accepts an
