@@ -13,7 +13,7 @@ that are registered for the apps installed in that context.
 # Overview
 
 The Shotgun extension panel uses the same color palette and basic layout as
-native Photoshop CC panels. It is comprised of 5 components:
+native Photoshop CC panels. It is comprised of five components:
 
 <center>
 ![Components](images/extension_components.png)
@@ -187,7 +187,7 @@ command provided by one of the installed apps in the configuration. The
 matches the command's display name registered by that app. In the example above, you can
 see four favorited commands: the file open and save dialogs from the
 `tk-multi-workfiles2` app as well as the standard Toolkit publish and snapshot
-dialogs. These 4 commands will now show in the favorites shelf.
+dialogs. These four commands will now show in the favorites shelf.
 
 ## Context Fields Display Hook
 
@@ -204,7 +204,7 @@ Once the data has been queried from Shotgun, the second method in the hook is
 called. This method, `get_context_html()`, receives the context entity
 dictionary populated with the queried fields specified by the
 `get_entity_fields()` method. The expected return value is a string containing
-formatted html to display the queried entity fields.
+formatted HTML to display the queried entity fields.
 
 The [default hook implementation](https://github.com/shotgunsoftware/tk-photoshopcc/blob/master/hooks/context_fields_display.py)
 is a good reference as to what is required by these methods.
