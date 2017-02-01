@@ -18,137 +18,25 @@ native Photoshop CC panels. It is comprised of five components:
 <center>
 ![Components](images/extension_components.png)
 </center>
+<br><br>
 
+1. **[Context Header](#context-header)** - Thumbnail and fields for the current context.
+2. **[Favorites Shelf](#favorites-shelf)** - Designed to show the most commonly-used apps for the current context.
+3. **[Command List](#command-list)** - All non-favorited commands for the current context.
+4. **[Context Menu](#context-menu)** - Additional context-related commands and debugging tools.
+5. **[Logging Console](#logging-console)** - A console overlay that displays logging output for debugging.
 
-1. **Context Header** - Thumbnail and fields for the current context.
-2. **Favorites Shelf** - Designed to show the most commonly-used apps for the current context.
-3. **Command List** - All non-favorited commands for the current context.
-4. **Context Menu** - Additional context-related commands and debugging tools.
-5. **Logging Console** - A console overlay that displays logging output for debugging.
-
-## Context Header
-
-The context header is a customizable area which can display information about
-the current Shotgun context.
-
-<center>
-![Context Header](images/extension_header.png)
-</center>
-
-The context is determined by the currently-active
-document. The [Shotgun Workfiles](https://support.shotgunsoftware.com/hc/en-us/articles/219033088-Your-Work-Files)
-app is typically used to browse to a Shotgun context and either open an existing
-file or create a new one. Once the context is determined by the engine, the
-header will update to display the context's thumbnail field detail. The field
-information is controlled by a hook. For information on how to customize the
-field display, see the [Installation & Configuration > Context Fields Display
-Hook](#context-fields-display-hook) section below.
-
-It should also be noted that since Photoshop CC is a multi-document interface,
-the context, and therefore the Shotgun extension, will update as you change the
-active document. It is important that artists understand this behavior,
-especially when working in multiple Shotgun contexts simultaneously.
-
-## Favorites Shelf
-
-The favorites shelf is similar to the menu favorites available in other Shotgun
-DCC integrations such as Maya and Houdini. This section of the interface makes
-the most commonly used Toolkit apps readily available and easy to find just
-under the context header.
-
-<center>
-![Shelf](images/extension_shelf.png)
-</center>
-
-The shelf displays the favorited commands as buttons that, when moused over,
-transition from grayscale to color and display their name in the label at the
-top. Tooltips for the buttons will show by hovering the mouse above them.
-
-Clicking one of the buttons will trigger the callback for the registered command
-to execute.
-
-For details on how to specify command favorites, see the [Installation &
-Configuration > Shelf Favorites](#configuring-favorites) section below.
-
-## Command List
-
-The command list shows the other "regular" commands that are registered for the
-current context.
-
-<center>
-![Commands](images/extension_commands.png)
-</center>
-
-Typically, apps installed within a pipeline configuration will register one or
-more commands that are displayed here. If the commands are not identified as
-favorites, and are not identified as context-menu commands, they will display
-here.
-
-The command list buttons behave in a manner similar to those in the favorites
-shelf. The only real difference is that they display as a list with the full
-name to the right of their icon.
-
-## Context Menu
-
-Any commands registered as context menu commands will show in the Shotgun
-extension panel's context menu.
-
-<center>
-![Context Menu](images/extension_context_menu.png)
-</center>
-
-Like the other command areas, these commands will change along with the context.
-Commands such as **Jump to Shotgun** and **Jump to Filesystem** will always be
-available here.
-
-## Logging Console
-
-The logging console shows all of the logging output from both the CEP Javascript
-interpreter and Toolkit's Python process.
-
-<center>
-![Console](images/extension_console.png)
-</center>
-
-If there are any issues with the extension that require support, the logging
-console output is extremely useful for helping the Shotgun support team debug
-the problem.
-
-# Installation & Configuration
+# Installation
 
 Installation of the Shotgun Engine for Photoshop CC follows the same protocol
 as the other Shotgun integrations. For information on installing engines and
-apps, see the [Administering Toolkit](https://support.shotgunsoftware.com/hc/en-us/articles/219033178-Administering-Toolkit)
-article. In addition, you can reference the [default toolkit config](https://github.com/shotgunsoftware/tk-config-default)
+apps, see the
+[Administering Toolkit](https://support.shotgunsoftware.com/hc/en-us/articles/219033178-Administering-Toolkit)
+article. In addition, you can reference the
+[default toolkit config](https://github.com/shotgunsoftware/tk-config-default)
 as an example of how to configure the integration.
 
-## PySide
-
-The Shotgun engine for Photoshop CC relies on PySide. Please see the official
-instructions for [Installing
-Pyside](http://pyside.readthedocs.io/en/latest/installing/index.html).
-
-## CEP Extension
-
-The extension itself is bundled with the engine and the engine handles
-installation automatically on the first launch of Photoshop CC. The extension is installed on the artist's local machine in the
-standard, OS-specific CEP extension directories:
-
-```shell
-# Windows
-> C:\Users\[user name]\AppData\Roaming\Adobe\CEP\extensions\
-
-# OS X
-> ~/Library/Application Support/Adobe/CEP/extensions/
-```
-
-Each time Photoshop CC is launched, the engine bootstrap code will check the
-version of the extension that is bundled with the engine against the version
-that is installed on the machine. This means that after an engine update,
-assuming a new version of the extension came with it, the installed extension
-will be automatically updated to the newly-bundled version.
-
-## Enabling the Extension
+# Enabling the extension
 
 Once the extension is installed, it will need to be launched via the extensions
 menu in Photoshop CC.
@@ -166,7 +54,131 @@ screen while the Shotgun integration is bootstrapping.
 This screen typically displays for a few seconds before the current context is
 determined and the commands are displayed.
 
-## Configuring Favorites
+# Interface components
+
+The following sections outline the components of the Shotgun Photoshop CC
+integration.
+
+## Context header
+
+The context header is a customizable area which can display information about
+the current Shotgun context.
+
+<center>
+![Context Header](images/extension_header.png)
+</center>
+
+The context is determined by the currently-active document. Once the context is
+determined by the engine, the header will update to display the context's
+thumbnail field detail. The field information is controlled by a hook. For
+information on how to customize the field display, see the
+[Configuration > Context Fields Display Hook](#context-fields-display-hook)
+section below.
+
+It should also be noted that since Photoshop CC is a multi-document interface,
+the context, and therefore the Shotgun extension, will update as you change the
+active document. It is important that artists understand this behavior,
+especially when working in multiple Shotgun contexts simultaneously.
+
+## Favorites shelf
+
+The favorites shelf is similar to the menu favorites available in other Shotgun
+DCC integrations such as Maya and Houdini. This section of the interface makes
+the most commonly used Toolkit apps readily available and easy to find just
+under the context header.
+
+<center>
+![Shelf](images/extension_shelf.png)
+</center>
+
+The shelf displays the favorited commands as buttons that, when moused over,
+transition from grayscale to color and display their name in the label at the
+top. Tooltips for the buttons will show by hovering the mouse above them.
+
+Clicking one of the buttons will trigger the callback for the registered command
+to execute.
+
+For details on how to specify command favorites, see the [Configuration > Shelf Favorites](#configuring-favorites)
+section below.
+
+## Command list
+
+The command list shows the other "regular" commands that are registered for the
+current context.
+
+<center>
+![Commands](images/extension_commands.png)
+</center>
+
+Typically, apps installed within a pipeline configuration will register one or
+more commands that are displayed here. If the commands are not identified as
+favorites, and are not identified as context-menu commands, they will display
+here.
+
+The command list buttons behave in a manner similar to those in the favorites
+shelf. The only real difference is that they display as a list with the full
+name to the right of their icon.
+
+## Context menu
+
+Any commands registered as context menu commands will show in the Shotgun
+extension panel's context menu.
+
+<center>
+![Context Menu](images/extension_context_menu.png)
+</center>
+
+Like the other command areas, these commands will change along with the context.
+Commands such as **Jump to Shotgun** and **Jump to Filesystem** will always be
+available here.
+
+## Logging console
+
+The logging console shows all of the logging output from both the CEP Javascript
+interpreter and Toolkit's Python process.
+
+<center>
+![Console](images/extension_console.png)
+</center>
+
+If there are any issues with the extension that require support, the logging
+console output is extremely useful for helping the Shotgun support team debug
+the problem.
+
+# Configuration and technical details
+
+The following sections outline some of the more technical aspects of the
+integration to help configure the integration to the specific needs of your
+studio pipeline.
+
+## PySide
+
+The Shotgun engine for Photoshop CC relies on PySide. Please see the official
+instructions for
+[Installing Pyside](http://pyside.readthedocs.io/en/latest/installing/index.html).
+
+## CEP extension
+
+The extension itself is bundled with the engine and the engine handles
+installation automatically on the first launch of Photoshop CC. The extension is
+installed on the artist's local machine in the standard, OS-specific CEP
+extension directories:
+
+```shell
+# Windows
+> C:\Users\[user name]\AppData\Roaming\Adobe\CEP\extensions\
+
+# OS X
+> ~/Library/Application Support/Adobe/CEP/extensions/
+```
+
+Each time Photoshop CC is launched, the engine bootstrap code will check the
+version of the extension that is bundled with the engine against the version
+that is installed on the machine. This means that after an engine update,
+assuming a new version of the extension came with it, the installed extension
+will be automatically updated to the newly-bundled version.
+
+## Configuring favorites
 
 The [Favorites Shelf](#favorites-shelf) can be configured to display any of the
 registered commands for your installed apps. To do this, simply add the
@@ -189,7 +201,7 @@ see four favorited commands: the file open and save dialogs from the
 `tk-multi-workfiles2` app as well as the standard Toolkit publish and snapshot
 dialogs. These four commands will now show in the favorites shelf.
 
-## Context Fields Display Hook
+## Context fields display hook
 
 The engine comes with a hook to control the fields displayed in the [Context
 Header](#context-header) section of the panel. There are two methods in the
@@ -274,7 +286,7 @@ for (i, layer) in enumerate(layers):
     layer.visible = original_visibility[i]
 ```
 
-## Environment Variables
+## Environment variables
 
 To aid in debugging, there are a set of environment variables that change some
 of the engine's default values:
