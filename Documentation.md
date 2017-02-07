@@ -318,6 +318,11 @@ engine. If not set, the system Python is used. If Photoshop is launched from a P
 response from Photoshop (default is 300 seconds). The legacy environment
 variable `SGTK_PHOTOSHOP_TIMEOUT` is also respected if set.
 
+## App Developer notes
+
+* Because the python process is separate from the Photoshop CC process, there is some work done within the engine to try to make the app windows show above the Photoshop window in as clean a manner as possible. One gotcha with this setup is the default option to use native OS windows for `QFileDialog`. If you are developing an app for use with this engine, be sure
+to set the option to not use the native dialog. [See an example of this in the tk-multi-pythonconsole app](https://github.com/shotgunsoftware/tk-multi-pythonconsole/blob/master/python/app/console.py#L218).
+
 ## Transitioning from the previous integration
 
 For instructions on how to transition from the legacy Photoshop integration,
