@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.3
+**2017-Feb-07**
+
+Corrects the path delimiter used when adding to PYTHONPATH from javascript.
+
 # v1.0.2
 **2017-Feb-06**
 
