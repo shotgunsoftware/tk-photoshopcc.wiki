@@ -9,6 +9,7 @@ questions about a particular release, don't hesitate to contact our support team
 Adds a getter method to the Adobe bridge class for getting the active document path.
 
 *Details:*
+
 This helps resolve the issue surrounding attempted lookups of active document paths when the active document is "new" and has not been saved. The new getter properly handles that situation and returns None, rather than raising a RuntimeError and causing nasty log messages to be printed.
 
 # v1.0.6
