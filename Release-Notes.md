@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.7
+**2017-Feb-21**
+
+Adds a getter method to the Adobe bridge class for getting the active document path.
+
+*Details:*
+This helps resolve the issue surrounding attempted lookups of active document paths when the active document is "new" and has not been saved. The new getter properly handles that situation and returns None, rather than raising a RuntimeError and causing nasty log messages to be printed.
+
 # v1.0.6
 **2017-Feb-20**
 
