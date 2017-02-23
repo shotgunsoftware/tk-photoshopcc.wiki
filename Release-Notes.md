@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.8
+**2017-Feb-22**
+
+Fix for how the context is determined after a restart of the CEP extension.
+
 # v1.0.7
 **2017-Feb-21**
 
