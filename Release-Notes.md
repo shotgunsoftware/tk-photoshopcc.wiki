@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.12
+**2017-Mar-09**
+
+Fix for a context cache bug that resulted in data missing from the cache when it shouldn't have been.
+
+*Details:*
+
+The complete fix for this bug in v1.0.11 will require v0.9.2 of tk-multi-workfiles2 in addition to the engine update here. This is a minor bug, though, which is tied to an edge case that most artist users will never encounter.
+
 # v1.0.11
 **2017-Mar-08**
 
