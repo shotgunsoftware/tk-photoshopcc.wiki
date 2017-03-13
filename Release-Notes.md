@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.13
+**2017-Mar-13**
+
+Fix for a bug related to context cache clearing on initial startup of SGTK.
+
 # v1.0.12
 **2017-Mar-09**
 
