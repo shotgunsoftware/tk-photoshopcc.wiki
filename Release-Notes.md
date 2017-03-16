@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.16
+**2017-Mar-16**
+
+Renames "context_follows_document" engine setting to "automatic_context_switch" to match that of the Houdini and Maya engines.
+
 # v1.0.15
 **2017-Mar-15**
 
