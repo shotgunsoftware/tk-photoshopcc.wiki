@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.0.14
+**2017-Mar-15**
+
+Adds "context_follows_document" engine setting.
+
+*Details:*
+
+Setting this to true will disable context changes when the active document is changed in Photoshop. Note that context changes will still occur as a result of loading a file with the workfiles app.
+
 # v1.0.13
 **2017-Mar-13**
 
