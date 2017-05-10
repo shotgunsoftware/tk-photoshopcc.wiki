@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.1.0
+**2017-May-10**
+
+zero config updates
+
 # v1.0.17
 **2017-Mar-17**
 
@@ -79,6 +84,8 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
+
+
 
 
 
