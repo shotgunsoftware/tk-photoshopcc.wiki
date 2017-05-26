@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.1.3
+**2017-May-26**
+
+Wraps save as into active document setting
+
 # v1.1.2
 **2017-May-12**
 
@@ -94,6 +99,8 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
+
+
 
 
 
