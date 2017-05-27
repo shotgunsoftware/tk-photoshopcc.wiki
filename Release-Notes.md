@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.1.5
+**2017-May-27**
+
+Adds additional save methods to engine to prevent context switching and to preserve the active document state
+
 # v1.1.4
 **2017-May-27**
 
@@ -104,6 +109,8 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
+
+
 
 
 
