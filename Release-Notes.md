@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.1.5
 **2017-May-27**
 
-Adds additional save methods to engine to prevent context switching and to preserve the active document state
+fixes saveAs typo
 
 # v1.1.4
 **2017-May-27**
