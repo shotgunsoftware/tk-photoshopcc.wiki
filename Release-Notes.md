@@ -3,6 +3,20 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.1.6
+**2017-August-23**
+
+Improved jpeg exports.
+
+*Details:*
+
+* A new `export_as_jpeg` method is now available at the engine level.
+* Some problems with `generate_thumbnail` are now fixed by calling `export_as_jpeg`:
+  * Documents are converted to 8 bits during the export.
+  * Documents size is now correctly retrieved and thumbnails are not generated anymore with the original document size.
+  * Photoshop native dialogs are disabled during the export.
+  * These improvements are available to any app already leveraging the `generate_thumbnail` method, e.g. [tk-multi-publish2](https://github.com/shotgunsoftware/tk-multi-publish2).
+
 # v1.1.5
 **2017-May-27**
 
@@ -109,7 +123,6 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
-
 
 
 
