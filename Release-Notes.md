@@ -6,11 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.1.7
 **2017-Sep-06**
 
-
-
-# v1.1.6
-**2017-August-23**
-
 Improved jpeg exports.
 
 *Details:*
