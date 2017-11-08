@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.2.0
+**2017-Nov-08**
+
+Now houses publish2 plugin hooks and supports template-based worklfows
+
 # v1.1.7
 **2017-Sep-06**
 
@@ -123,6 +128,8 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
+
+
 
 
 
