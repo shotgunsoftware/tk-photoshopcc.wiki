@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.2.1
 **2017-Dec-11**
 
-Version names will now include version number 
+Bug fix: 
+* Uploaded Versions will now include the full filename as the Version name. Prior to this, the version number would be stripped.
 
 # v1.2.0
 **2017-Nov-08**
