@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.3.0
+**2017-Dec-22**
+
+Performance bug fixed and adds a helper method.
+
+*Details:*
+
+- A performance problem existed when the active document was a file being read from network storage and resided in a deep filesystem structure. This was due to the activeDocument change polling that was used to trigger context changes in the panel extension. Instead of polling, we're now triggering context changes based on events fired by CEP.
+
+- Adds a helper method for getting the active document and active document path.
+
 # v1.2.1
 **2017-Dec-11**
 
