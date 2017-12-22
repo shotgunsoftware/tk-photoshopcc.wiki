@@ -329,7 +329,6 @@ For instructions on how to transition from the legacy Photoshop integration,
 please see
 [this document](https://support.shotgunsoftware.com/hc/en-us/articles/115000027894).
 If you run into any trouble or have any further questions about this transition,
-please contact
-[support@shotgunsoftware.com](mailto:support@shotgunsoftware.com).
+please contact [Shotgun Support](https://support.shotgunsoftware.com/hc/en-us/requests/new).
 
 
