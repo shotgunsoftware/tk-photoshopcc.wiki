@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.4.0
+**2018-Feb-01**
+
+Better supports roaming user profiles on Windows networks.
+
+*Details:*
+
+- When roaming user profiles are used on a Windows network, using the CEP api to get the path to the extension's root folder returns the path with any $ characters encoded as %24. We work around this issue in our code now to ensure that the extension initializes properly.
+- The extension is now more fault tolerant to a missing .version file. This issue arises rarely, but was not handled gracefully.
+- Publishing documents using tk-multi-publish2 no longer forces the use of the .psd extension. This was particularly a problem for clients that make use of .psb files in their pipeline.
+
 # v1.3.0
 **2017-Dec-22**
 
