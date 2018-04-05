@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.5.1
+**2018-Apr-05**
+
+PySide2 support and cleaner shutdown.
+
+*Details:*
+
+- The engine can now be used with either PySide2 or PySide.
+- The engine shutdown has been improved to avoid potential crashes with threads deletion when quitting Photoshop.
+
 # v1.5.0
 **2018-Feb-23**
 
