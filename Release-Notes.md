@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.5.3
+**2018-May-14**
+
+Now ensures that the work file folder exists when versioning up the work file during publishing.
+
+*Details:*
+
+This fix will make sure that the destination folder exists before saving the file. This mainly was an issue if your template had dynamic folders between the workarea and the actual file. For example, if you had a template that used a version folder like this: `.../work/photoshop/{version}/{name}.{version}.psd`.
+
 # v1.5.2
 **2018-Apr-12**
 
