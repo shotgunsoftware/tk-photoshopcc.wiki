@@ -3,7 +3,7 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
-# v1.6.1
+# v1.6.2
 **2018-Jun-14**
 
 Fixes post-launch context when a file is opened during engine initialization.
