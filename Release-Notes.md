@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.7.0
+**2019-Mar-14**
+
+Now utilizes a shared adobe framework.
+
+*Details:*
+
+This large refactor moves most of the business logic out of this engine and into a framework, shared between all adobe engines.
+
+
 # v1.6.3
 **2018-Sep-04**
 
@@ -212,6 +222,8 @@ Passed QA and ready for release!
 **2017-Jan-20**
 
 First release candidate for the tk-photoshopcc engine!
+
+
 
 
 
