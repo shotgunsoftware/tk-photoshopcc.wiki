@@ -304,7 +304,7 @@ when logging output. The legacy environment variable
 `SHOTGUN_ADOBE_PYTHON` - The path to the Python executable to use when launching the
 engine. If not set, the system Python is used. If Photoshop is launched from a Python process, like Shotgun Desktop or via the tk-shell engine, the Python used by that process will be used by the Photoshop integration.
 
-Note: Additional environment variables exist in the Adobe Framwork. For details, please see the
+Note: Additional environment variables exist in the Adobe Framework. For details, please see the
 [developer documentation](https://developer.shotgunsoftware.com/tk-framework-adobe/).
 
 ## App Developer notes
