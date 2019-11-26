@@ -6,7 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.7.3
 **2019-Nov-26**
 
-A file path can now be provided via the `SGTK_FILE_TO_OPEN` environment variable prior to launching Photoshop, and it will open the file on start up.
+Added support for opening a file on startup.
+
+*Details:*
+
+When using this update, and the v0.3.1 release of `tk-shotgun-launchpublish` you can now use the Toolkit action "Open In Associated Application" on a Photoshop `PublishedFile` entity via the Shotgun site, to launch Photoshop CC with the Shotgun integration and open the chosen `PublishedFile`.
 
 # v1.7.2
 **2019-Apr-11**
