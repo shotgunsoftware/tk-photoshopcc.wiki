@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.7.3
+**2019-Nov-26**
+
+A file path can now be provided via the `SGTK_FILE_TO_OPEN` environment variable prior to launching Photoshop, and it will open the file on start up.
+
 # v1.7.2
 **2019-Apr-11**
 
