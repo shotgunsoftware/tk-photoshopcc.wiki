@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team! 
 
+# v1.7.4
+**2019-Nov-26**
+
+Supports Adobe's new installation path convention for 2020+ releases.
+
 # v1.7.3
 **2019-Nov-26**
 
