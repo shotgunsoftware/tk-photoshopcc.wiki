@@ -4,13 +4,13 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team! 
 
 # v1.11.1
-2024-Aug-13
+**2024-Aug-13**
 
 Remove CC from product name
 Run mogrify to strip the problematic profiles
 
 # v1.11.0
-2024-Jun-20
+**2024-Jun-20**
 
 Pyside and Qt4 code cleanup
 
