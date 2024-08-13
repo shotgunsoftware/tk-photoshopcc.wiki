@@ -6,8 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.11.1
 **2024-Aug-13**
 
-Remove CC from product name
-Run mogrify to strip the problematic profiles
+Remove CC from product name. Run mogrify to strip the problematic profiles.
 
 # v1.11.0
 **2024-Jun-20**
