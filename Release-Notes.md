@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.11.3
 **2024-Oct-9**
 
-Fix placeholder text style
+Fix placeholder text style for Qt6
 
 # v1.11.2
 **2024-Sep-9**
